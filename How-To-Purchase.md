@@ -1,11 +1,13 @@
-1. Go to <b><a href="http://pttracker.net/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">official website</a></b>
+1. Go to <b><a href="http://pttracker.net/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Website</a></b>
 
-2. Click on "BUY NOW" button
+2. Click on "Buy Now" button at the top or scroll to the bottom.
 
-3. Enter your email address and click next
+3. Choose the package you would like.
 
-4. Send the currency to the address provided
+3. Enter your email address and click next.
 
-5. Sit back and wait for confirmations on the blockchain
+4. Send the currency to the address provided.
 
-6. Check your email for licence key
+5. Sit back and wait for confirmations on the blockchain.
+
+6. Check your email for licence key.
