@@ -9,6 +9,8 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 
 <b><a href="https://discord.gg/Er6UfJm" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Support Discord</a></b>
 
+<b>Contact us to become an official reseller or to apply for our affiliate program!</b>
+
 <a href="https://i.gyazo.com/a9d3c05193c0bd22b03b0a13ba55d147.png"><img src="https://i.gyazo.com/a9d3c05193c0bd22b03b0a13ba55d147.png" alt="Screenshot" border="0"></a>
 
 <h2>FAQ</h2>
