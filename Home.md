@@ -56,9 +56,9 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 
 <h2>Official PtTracker Resellers</h2>
 
-https://cryptoprofitbot.com/  (English) 
+<a href="https://cryptoprofitbot.com/" target="_blank">https://cryptoprofitbot.com/</a>  (English) 
 
-https://profittrailer-services.com/  (French & English)
+<a href="https://profittrailer-services.com/" target="_blank">https://profittrailer-services.com/</a>  (French & English)
 
 <h2>Please Donate!</h2>
 
