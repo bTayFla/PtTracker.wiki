@@ -26,12 +26,12 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 <br>
 <details>
 	<summary><b>Are all base currencies are supported?</b></summary>
-	Yes, PtTracker will work on any base currencies that ProfitTrailer supports Ex. BTC, ETH, USDT and BNB.
+	Yes, PtTracker will work on any base currencies that ProfitTrailer supports Ex. BTC, ETH, XMR, USDT and BNB.
 </details>
 <br>
 <details>
-	<summary><b>Are all exchanges are supported?</b></summary>
-	Yes, PtTracker will work on any extange that ProfitTrailer supports.
+	<summary><b>What exchanges are supported?</b></summary>
+	Yes, PtTracker will work on any exchange that ProfitTrailer supports.
 </details>
 <br>
 <details>
