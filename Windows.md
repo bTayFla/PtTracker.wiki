@@ -2,7 +2,9 @@
 2. Unzip the PtTracker.zip and move the PtTracker Folder (The Whole Folder Not The Files) into the ProfitTrailer Folder (same directory as profittrailer.jar and application.properties).
 3. Navigate into the PtTracker Folder.
 4. Open PtTracker.json in your favorite text editor (Like Notepad++), add your UserID, LicenseKey, ProfitTrailer WebUrl, ProfitTrailer WebPassword, and any deposits and withdrawals. Here you can also change the Port or FiatCurrency; You can also add SSLEnabled or a BotName. Save and close the file. 
-5. Right click on the PtTracker.exe and click Properties all the way at the bottom then see if yours has been blocked by looking at this example picture [![Screenshot from Gyazo](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4/raw)](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4) 
+5. Right click on the PtTracker.exe and click Properties (all the way at the bottom).
+6. Look at the example picture below in the red box it says unblock. If your properties has this, please check the box next to unblock then click apply and ok. If yours does not have this please the properties.
+[![Screenshot from Gyazo](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4/raw)](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4) 
 
 4. After installing PtTracker, <b><a href="https://cesanta.com/binary.html">Download Mongoose</a></b> and place the executable file in your ProfitTrailer Folder (same directory as profittrailer.jar and application.properties)<br>
 
