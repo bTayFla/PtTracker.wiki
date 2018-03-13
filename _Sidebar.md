@@ -1,9 +1,11 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><a href="http://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67"></p>
+            <p><a href="https://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67"></p>
+<div class="gollum-markdown-content readability-sidebar box box-small">
+          <div class="wiki-custom-sidebar  markdown-body">
+            <p><a href="https://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67"></p>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
-<li><a href="https://pttracker.net/"><b>Official Website</b></a></li>
 <li><a href="https://discord.gg/Er6UfJm"><b>Official Discord</b></a></li>
 <li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Install Guides</b></a>
