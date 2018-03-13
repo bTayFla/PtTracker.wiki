@@ -4,15 +4,15 @@
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <li>
-<a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide">Purchase Guide</a>
+<a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide"><b>Purchase Guide</b></a>
 </li>
 <li>
-<a href="https://github.com/bTayFla/PtTracker/wiki/Windows">Install Guide</a>
+<a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Install Guides</b></a>
 <ul>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows">Windows</a></li>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux">Linux</a></li>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac">Mac</a></li>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi">Raspberry Pi</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Windows</b></a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux"><b>Linux</b></a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac"><b>Mac</b></a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi"><b>Raspberry Pi</b></a></li>
 </ul>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting">Troubleshooting</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
 </ul>
