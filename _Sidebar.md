@@ -5,8 +5,7 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide"><b>Purchase Guide</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide"><b>Purchase Guide</b></a></li>
-<li>
-<a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Install Guides</b></a>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Install Guides</b></a>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Windows</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux"><b>Linux</b></a></li>
