@@ -12,4 +12,4 @@
 
 7. If you do plan to access this from other devices other than the host machine please <b><a href="https://pttracker.net/license/changeIP/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">register the host IP.</a></b> and open the port on your firewall using this <b><a href="https://www.youtube.com/watch?v=cEAiVr7Ibl0" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide.</a></b>
 
-8. <b>If running multiple bots/exchanges.</b> You must complete all steps above the same way (skip 9) ,however, on step 4 please change the port to one above the default/last one for each additional bot. 
+8. <b>If running multiple bots/exchanges.</b> You must complete all steps above the same way (skip 9), however, on step 4 please change the port to one above the default/last one for each additional bot. 
