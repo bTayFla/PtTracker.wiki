@@ -20,8 +20,8 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 </details> 
 <br>
 <details> 
-  	<summary><b>Will it work with the ProfitTrailer Feeder addon?</b></summary>
-  	Yes, PtTracker does not make any changes to your setup or files.
+  	<summary><b>Will it work with the ProfitTrailer Feeder/Magic add-on?</b></summary>
+  	Yes, PtTracker does not make any changes to your setup or configuration files.
 </details>
 <br>
 <details>
@@ -31,22 +31,22 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 <br>
 <details>
 	<summary><b>What exchanges are supported?</b></summary>
-	Yes, PtTracker will work on any exchange that ProfitTrailer supports.
+	Yes, PtTracker will work on all exchanges that ProfitTrailer supports.
 </details>
 <br>
 <details>
-	<summary><b>Is my data safe?</b></summary> 
-	Yes, PtTracker is simply an html file and works by reading the ProfitTrailerData.json file created by ProfitTrailer. Since this file only contains bot trading data, PtTracker is safe, secure, and does not access or use any api keys or other sensitive information.
+	<summary><b>Is my data and API keys safe?</b></summary> 
+	Yes, PtTracker works by reading the ProfitTrailerData.json and log files created by ProfitTrailer. Since this file only contains bot trading data, PtTracker is safe, secure, and does not access or use any API keys or other sensitive information. Elroy has also looked through the code and has deemed it is safe. 
 </details>
 <br>
 <details>
 	<summary><b>Can I use PtTracker on more than one bot/exchange?</b></summary>
-	Your PtTracker license key will work for as many bots as you want as long as they are on the same IP address. If you use bots on different machines, a license key will need to be purchased for each machine. (Note: Your license key has single user access. If you give it to someone else, your tracker will no longer work.)
+	Your PtTracker license key will work for as many bots as you want as long as they are on the same machine. If you use bots on different machines, a license key will need to be purchased for each machine.
 </details>
 <br>
 <details>
 	<summary><b>Is PtTracker officially endorsed by ProfitTrailer?</b></summary>
-	Not yet! However, we hope to make this happen soon. Hint hint @ProfitTrailer ;)
+	No, ProfitTrailer can not promote products they did not develop as this would be a liability. 
 </details>
 <br>
 <details>
