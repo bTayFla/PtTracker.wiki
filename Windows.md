@@ -12,7 +12,7 @@
 
 [![Screenshot from Gyazo](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4/raw)](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4) 
 
-7. Run the PtTracker.exe file at which point your PtTracker monitoring page will open in your default browser.
+7. Double click the PtTracker.exe file to run it, at which point your PtTracker monitoring page will open in your default browser.
 
 8. You must log in using your ProfitTrailer Password.
 
