@@ -1,3 +1,5 @@
+<h2>These instructions are for v2.0 and future releases only!</h2>
+
 1. Download the zip file from the <b><a href="https://pttracker.net/update/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Download</a></b>. 
 
 2. Unzip the PtTracker.zip to a location on your local computer. 
