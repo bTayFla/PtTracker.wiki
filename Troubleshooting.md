@@ -1,6 +1,7 @@
 <h2>Console says error in PtTracker.json</h2>
 
 1. Please valadate your json file here https://jsonlint.com/ which will tell you if it has an error and what line it is on. 
+
 2. The default config with 3 transfers should look like this 
 
 ```
@@ -26,3 +27,19 @@
 ```
 
 3. The most commor error is having improper spacing on lines or having an extra comma / missing a comma after each line in a string except the last.
+
+<h2>Console says can not log into ProfitTrailer</h2>
+
+1. Make sure your WebUrl is correct WITH the correct port ending.
+
+2. Make sure your WebPassword is correct.
+
+<h2>Nothing shows up when I run</h2>
+
+1. Refresh the page and wait 30 seconds and refresh again.
+
+2. Stop the PtTracker application.
+
+3. Make sure "FiatCurrency": "USD", is an actual fiat and not any base pair (BTC, ETH, XMR, USDT and BNB)
+
+4. Start the PtTracker application.
