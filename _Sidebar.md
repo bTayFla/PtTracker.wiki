@@ -16,7 +16,7 @@
 <li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
 <br>
 </br>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Install Guides</b></a>
+<li><b>Install Guides</b>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Windows</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux"><b>Linux</b></a></li>
