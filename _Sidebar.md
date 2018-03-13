@@ -5,9 +5,6 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki">Home</a></li>
 <li>
 <a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide">Purchase Guide</a>
-<ul>
-<li><a href="https://github.com/angular/angular.js/wiki/Contribution%3A-Contribution-Checklist">Contribution Checklist</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Contribution%3A-Writing-AngularJS-Documentation">Writing AngularJS Documentation</a></li>
 </ul>
 </li>
 <li>
