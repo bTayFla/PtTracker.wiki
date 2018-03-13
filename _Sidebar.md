@@ -1,6 +1,6 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><a href="https://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67"></p>
+            <p><a href="https://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67" style="height:30px;></p>
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
             <p><a href="https://discord.gg/Er6UfJm"><img src="https://vignette.wikia.nocookie.net/rblxofftopic/images/b/bd/Discord_logo_svg.png/revision/latest/scale-to-width-down/640?cb=20170707023932"></p>
