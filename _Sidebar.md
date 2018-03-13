@@ -13,22 +13,6 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux">Linux</a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac">Mac</a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi">Raspberry Pi</a></li>
-</ul>
-</li>
-<li>
-<a href="https://github.com/angular/angular.js/wiki/Resources">Resources</a>
-<ul>
-<li><a href="https://github.com/angular/angular.js/wiki/Resources%3A-Training-Courses">Training Courses</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Resources%3A-JSFiddle-Examples">JSFiddle Examples</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Resources%3A-Upcoming-Events">Upcoming Events</a></li>
-</ul>
-</li>
-<li>
-<a href="https://github.com/angular/angular.js/wiki/Design-discussions">Design discussions</a>
-<ul>
-<li><a href="https://github.com/angular/angular.js/wiki/Design-discussions%3A-Routing-Design-Discussion">Routing Design Discussion</a></li>
-</ul>
-</li>
-<li><a href="https://github.com/angular/angular.js/wiki/Projects-using-AngularJS">Projects using AngularJS</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/FAQ">FAQ</a></li>
+
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul>
