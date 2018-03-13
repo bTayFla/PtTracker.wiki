@@ -6,7 +6,7 @@
 
 4. Open PtTracker.json in your favorite text editor (Like Brackets), add your UserID, LicenseKey, ProfitTrailer WebUrl, ProfitTrailer WebPassword, and any deposits and withdrawals. Here you can also change the Port or FiatCurrency; You can also add SSLEnabled or a BotName. Save and close the file. If you enabled SSL please follow the <b><a href="https://www.comodo.com/support/products/authentication_certs/setup/mac_chrome.php" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide to import the certificate.</a></b>
 
-5. Open terminal and navigate to the PtTracker folder and run `./PtTracker` at which point your PtTracker monitoring page will open in your default browser.
+5. Open Terminal and navigate to the PtTracker folder and run `./PtTracker` at which point your PtTracker monitoring page will open in your default browser.
 
 6. You must log in using your ProfitTrailer Password.
 
