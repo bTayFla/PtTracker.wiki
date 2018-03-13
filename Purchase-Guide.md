@@ -1,4 +1,4 @@
-1. Go to <b><a href="http://pttracker.net/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Website</a></b>
+1. Go to the <b><a href="http://pttracker.net/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Website</a></b>
 
 2. Click on "Buy Now" button at the top or scroll to the bottom.
 
