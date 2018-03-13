@@ -8,7 +8,7 @@
 
 5. Right click on the PtTracker.exe and click Properties (all the way at the bottom).
 
-6. Look at the example picture below in the red box it says unblock. If your properties has this, please check the box next to unblock then click apply and ok. If yours does not have this please the properties.
+6. Look at the example picture below in the red box it says unblock. If your properties has this, please check the box next to unblock then click apply and ok. If yours does not have this please close the properties.
 
 [![Screenshot from Gyazo](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4/raw)](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4) 
 
