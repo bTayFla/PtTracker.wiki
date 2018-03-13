@@ -1,6 +1,6 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
-            <p><img src="https://camo.githubusercontent.com/17fe7c9c7a8cd0c400b1dc1e040a276f50380c25/68747470733a2f2f616e67756c61726a732e6f72672f2f696d672f416e67756c61724a532d6c617267652e706e67" alt="AngularJS" data-canonical-src="https://angularjs.org//img/AngularJS-large.png"></p>
+            <p><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67" alt="AngularJS" data-canonical-src="https://angularjs.org//img/AngularJS-large.png"></p>
 <ul>
 <li><a href="https://github.com/angular/angular.js/wiki/Home">Home</a></li>
 <li>
