@@ -5,7 +5,6 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki">Home</a></li>
 <li>
 <a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide">Purchase Guide</a>
-</ul>
 </li>
 <li>
 <a href="https://github.com/angular/angular.js/wiki/Dev-Guide">Dev Guide</a>
