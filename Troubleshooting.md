@@ -38,7 +38,7 @@
 
 4. Start the PtTracker application.
 
-<h2>Nothing shows up when I run</h2>
+<h2>Nothing shows up in the monitoring screen when I run</h2>
 
 1. Refresh the page and wait 30 seconds and refresh again.
 
@@ -47,3 +47,9 @@
 3. Make sure "FiatCurrency": "USD", is an actual fiat and not any base pair (BTC, ETH, XMR, USDT and BNB)
 
 4. Start the PtTracker application.
+
+<h2>Nothing starts when I try to run it</h2>
+
+1. If on Windows please make sure you unblocked the application using the setup guide for windows
+
+2. Make a virus protection exemption for the whole PtTracker folder as sometimes webservers do get flagged as viruses. 
