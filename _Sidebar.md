@@ -1,7 +1,8 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
             <a href="https://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67">
-<div align="center"><b><font color="#999">The Premiere Real-Time ProfitTrailer Tracking Addon</font></b>
+<div align="center">
+<b><font color="#999">The Premiere Real-Time ProfitTrailer Tracking Addon</font></b>
 
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
