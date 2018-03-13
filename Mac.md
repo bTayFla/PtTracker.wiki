@@ -1,6 +1,6 @@
 1. Download the zip file from the <b><a href="https://pttracker.net/update/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Download</a></b>. 
 
-2. Unzip the PtTracker.zip and move the PtTracker Folder (The Whole Folder Not The Files) into the ProfitTrailer Folder (same directory as profittrailer.jar and application.properties).
+2. Unzip the PtTracker.zip and move the PtTracker Folder (The Whole Folder Not The Files) next to the ProfitTrailer Folder (ex. Both ProfitTrailer and PtTracker folders are on the desktop next to each other).
 
 3. Navigate into the PtTracker Folder.
 
