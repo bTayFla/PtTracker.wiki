@@ -4,7 +4,7 @@
 <div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
             <div align="center">
-<p><a href="https://discord.gg/Er6UfJm"><img src="https://vignette.wikia.nocookie.net/rblxofftopic/images/b/bd/Discord_logo_svg.png/revision/latest/scale-to-width-down/640?cb=20170707023932" height="30"></p>
+<a href="https://discord.gg/Er6UfJm"><img src="https://vignette.wikia.nocookie.net/rblxofftopic/images/b/bd/Discord_logo_svg.png/revision/latest/scale-to-width-down/640?cb=20170707023932" height="30"></div>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
