@@ -4,6 +4,7 @@
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide"><b>Purchase Guide</b></a>
 </li>
 <li>
