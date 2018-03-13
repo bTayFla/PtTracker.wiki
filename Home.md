@@ -2,9 +2,6 @@
 <br>
 <b><font color="#999">PtTracker - The Ultimate ProfitTrailer Tracking Add-on</font></b>
 
-
-PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log file) to automatically track your daily and monthly profits in real time. Added tools inlude: Data Exporting for Taxes, and Manual Backup of Profit Trailer Trading Data.
-
 <b><a href="http://pttracker.net/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Website</a></b>
 
 <b><a href="https://discord.gg/Er6UfJm" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Support Discord</a></b>
