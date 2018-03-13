@@ -30,9 +30,13 @@
 
 <h2>Console says can not log into ProfitTrailer</h2>
 
-1. Make sure your WebUrl is correct WITH the correct port ending.
+1. Stop the PtTracker application.
 
-2. Make sure your WebPassword is correct.
+2. Make sure your WebUrl is correct WITH the correct port ending.
+
+3. Make sure your WebPassword is correct.
+
+4. Start the PtTracker application.
 
 <h2>Nothing shows up when I run</h2>
 
