@@ -1,8 +1,5 @@
-1. Change trading.logHistory in the application.properties file in your ProfitTrailer folder to prevent data removal:
-
-	```trading.logHistory = 365```
-
-2. Download the zip file from <b><a href="http://pttracker.net/update/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Download</a></b>. Extract the PtTracker.zip and move all the files directly into your ProfitTrailer Folder (same directory as profittrailer.jar and application.properties)
+1. Download the zip file from the <b><a href="https://pttracker.net/update/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Download</a></b>. 
+2. Unzip the PtTracker.zip and move all the files directly into your ProfitTrailer Folder (same directory as profittrailer.jar and application.properties)
 
 3. Open PtTracker.json in your favorite text editor, add your username, license key, starting value, and any deposits and withdrawals then save and close the file.
 
@@ -24,6 +21,6 @@
 
 6. Run the Run_Profit_Tracker.bat file. On the first run you will be asked if you want a password. If you want to set a password you must say yes and set the username and password, otherwise say no. The tracker webpage will open at which point you must log in if you set a password. On subsequent runs if you did set a password and want to reset it say yes and if you want to continue using the same password say no. 
 
-7. If you do plan to access this from other devices other than the host machine please <b><a href="http://pttracker.net/license/changeIP/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">register the host IP.</a></b> and open the port on your firewall using this <b><a href="https://www.youtube.com/watch?v=2AcqibSJ8ng" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide.</a></b>
+7. If you do plan to access this from other devices other than the host machine please <b><a href="https://pttracker.net/license/changeIP/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">register the host IP.</a></b> and open the port on your firewall using this <b><a href="https://www.youtube.com/watch?v=2AcqibSJ8ng" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide.</a></b>
 
 8. <b>If running multiple bots/exchanges.</b> Edit the mongoose.conf file in the second bot and change the port to a new port (ex. 8085). All other steps are the same.
