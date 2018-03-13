@@ -12,6 +12,7 @@
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></font></li>
 <li><a href="https://pttracker.net/#services"><b>Features</b></a></li>
+<li><a href="https://pttracker.net/#pricing"><b>Buy Now</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Resellers-List"><b>Resellers List</b></a></li>
 <li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
 <br>
