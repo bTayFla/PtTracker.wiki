@@ -2,7 +2,7 @@
           <div class="wiki-custom-sidebar  markdown-body">
             <p><a href="http://pttracker.net/"><img src="https://camo.githubusercontent.com/3208e7435ec1706a5d8e01a3ded5e73388180574/687474703a2f2f7074547261636b65722e6e65742f5074547261636b65724c6f676f2e706e67"></p>
 <ul>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki">Home</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></a></li>
 <li>
 <a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide">Purchase Guide</a>
 </li>
