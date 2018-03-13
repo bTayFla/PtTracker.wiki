@@ -23,7 +23,7 @@
 ### Starting PtTracker with pm2
 
 11. Create a new file on your VPS via FTP. Right click where you dragged over PtTracker and create new file.
-12. Name it pm2-start-ptt.json and insert the following code: 
+12. Name it `pm2-start-ptt.json` and insert the following code: 
 
 ```json
 {
