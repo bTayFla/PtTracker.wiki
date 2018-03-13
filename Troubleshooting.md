@@ -1,6 +1,6 @@
 <h2>Console says "There was a Problem reading PtTracker configuration file: Unexpected string in JSON"</h2>
 
-<img src="https://media.discordapp.net/attachments/415769827941154827/423195885569179648/unknown.png>
+<img src="https://media.discordapp.net/attachments/415769827941154827/423195885569179648/unknown.png">
 
 1. Please valadate your json file here https://jsonlint.com/ which will tell you if it has an error and what line it is on. 
 
