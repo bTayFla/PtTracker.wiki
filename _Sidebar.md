@@ -14,7 +14,5 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac">Mac</a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi">Raspberry Pi</a></li>
 </ul>
-</ul>
-</ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul>
