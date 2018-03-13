@@ -16,6 +16,5 @@
 </ul>
 </ul>
 </ul>
-</li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul>
