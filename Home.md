@@ -13,7 +13,7 @@ PtTracker is a ProfitTrailer addon that uses the bot trading data (from the log 
 
 <a href="https://i.gyazo.com/a9d3c05193c0bd22b03b0a13ba55d147.png"><img src="https://i.gyazo.com/a9d3c05193c0bd22b03b0a13ba55d147.png" alt="Screenshot" border="0"></a>
 
-<h2>FAQ</h2>
+<h2>Frequents Questions</h2>
 <details> 
   	<summary><b>Is my setup supported?</b></summary>
    	Yes, PtTracker will work on any operating system that ProfitTrailer supports. 
