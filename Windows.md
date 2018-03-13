@@ -1,19 +1,8 @@
 1. Download the zip file from the <b><a href="https://pttracker.net/update/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">Official Download</a></b>. 
-2. Unzip the PtTracker.zip and move all the files directly into your ProfitTrailer Folder (same directory as profittrailer.jar and application.properties)
-
-3. Open PtTracker.json in your favorite text editor, add your username, license key, starting value, and any deposits and withdrawals then save and close the file.
-
-	* <b>StartingValue</b> is the balance you started with when you first purchased the bot and is needed to calculate your current balance. If you do not update this, your balance will not be accurate. If you do not know your starting value you can put a number you think is close then once it is running there will be a fix button on the top right next to current value. Click this button and put your actual current value and it will tell you how much your starting balance was.
-
-	* <b>Deposits/Withdrawls</b> can be added by editing the transfers section in PtTracker.json. Simple add the date (mm/dd/yyyy format) and a positive or negative value. (Do not add a comma to the last item or PtTracker will not work.)
-
-		```
-		"Transfers": {
-		"01/07/2018": "0.06",
-		"02/02/2018": "-0.02",
-		"02/14/2018": "0.8"
-		}
-		```
+2. Unzip the PtTracker.zip and move the PtTracker Folder (The Whole Folder Not The Files) into the ProfitTrailer Folder (same directory as profittrailer.jar and application.properties).
+3. Navigate into the PtTracker Folder.
+4. Open PtTracker.json in your favorite text editor (Like Notepad++), add your UserID, LicenseKey, ProfitTrailer WebUrl, ProfitTrailer WebPassword, and any deposits and withdrawals. Here you can also change the Port or FiatCurrency; You can also add SSLEnabled or a BotName. Save and close the file. 
+5. Right click on the PtTracker.exe and click Properties all the way at the bottom then see if yours has been blocked by looking at this example picture [![Screenshot from Gyazo](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4/raw)](https://gyazo.com/b1f4cf6da270e4c203bf35286acab1e4) 
 
 4. After installing PtTracker, <b><a href="https://cesanta.com/binary.html">Download Mongoose</a></b> and place the executable file in your ProfitTrailer Folder (same directory as profittrailer.jar and application.properties)<br>
 
