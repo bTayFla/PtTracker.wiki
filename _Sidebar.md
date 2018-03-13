@@ -17,3 +17,8 @@
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul>
+</ul>
+</li>
+<li><a href="https://github.com/angular/angular.js/wiki/Projects-using-AngularJS">Projects using AngularJS</a></li>
+<li><a href="https://github.com/angular/angular.js/wiki/FAQ">FAQ</a></li>
+</ul>
