@@ -6,7 +6,7 @@
 
 3. Navigate into the PtTracker Folder.
 
-4. Open PtTracker.json in your favorite text editor (Like Notepad++), add your UserID, LicenseKey, ProfitTrailer WebUrl, ProfitTrailer WebPassword, and any deposits and withdrawals. Here you can also change the Port or FiatCurrency; You can also add SSLEnabled or a BotName. Save and close the file. If you enabled SSL please follow the <b><a href="https://www.comodo.com/support/products/authentication_certs/setup/mac_chrome.php" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide to import the certificate.</a></b>
+4. Open PtTracker.json in your favorite text editor (Like Notepad++), add your UserID, LicenseKey, ProfitTrailer WebUrl (to access the data files from PT without file system access), ProfitTrailer WebPassword (to access the data files from PT without file system access), and any deposits and withdrawals. Here you can also change the Port or FiatCurrency; You can also add SSLEnabled or a BotName. Save and close the file. If you enabled SSL please follow the <b><a href="https://www.comodo.com/support/products/authentication_certs/setup/mac_chrome.php" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">guide to import the certificate.</a></b>
 
 5. Right click on the PtTracker.exe and click Properties (all the way at the bottom).
 
