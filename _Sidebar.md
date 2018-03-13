@@ -7,14 +7,12 @@
 <a href="https://github.com/bTayFla/PtTracker/wiki/Purchase-Guide">Purchase Guide</a>
 </li>
 <li>
-<a href="https://github.com/angular/angular.js/wiki/Dev-Guide">Dev Guide</a>
+<a href="https://github.com/bTayFla/PtTracker/wiki/Windows">Install Guide</a>
 <ul>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-Anti-Patterns">Anti Patterns</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-Best-Practices">Best Practices</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-Understanding-Dependency-Injection">Understanding Dependency Injection</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-Understanding-Directives">Understanding Directives</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-Understanding-Scopes">Understanding Scopes</a></li>
-<li><a href="https://github.com/angular/angular.js/wiki/Dev-Guide%3A-When-to-use-%24scope.%24apply()">When to use $scope.$apply()</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows">Windows</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux">Linux</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac">Mac</a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi">Raspberry Pi</a></li>
 </ul>
 </li>
 <li>
