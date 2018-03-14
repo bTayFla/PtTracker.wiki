@@ -56,7 +56,7 @@
 
 2. Make a virus protection exemption for the whole PtTracker folder as sometimes webservers do get flagged as viruses. 
 
-<h2>Console says SQLITE_ERROR: near "letter"</ht>
+<h2>Console says SQLITE_ERROR: near "letter"</h2>
 
 <img src="https://media.discordapp.net/attachments/414972283288027144/423517930819551242/unknown.png">
 
