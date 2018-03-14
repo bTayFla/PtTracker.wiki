@@ -38,7 +38,9 @@
 
 3. Make sure your WebPassword is correct.
 
-4. Start the PtTracker application.
+4. Make sure PT is running.
+
+5. Start the PtTracker application.
 
 <h2>Nothing shows up in the monitoring screen when I run</h2>
 
