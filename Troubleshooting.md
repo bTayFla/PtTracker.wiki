@@ -55,3 +55,9 @@
 1. If on Windows please make sure you unblocked the application using the setup guide for windows
 
 2. Make a virus protection exemption for the whole PtTracker folder as sometimes webservers do get flagged as viruses. 
+
+<h2>Console says SQLITE_ERROR: near "letter"</ht>
+
+<img src="https://media.discordapp.net/attachments/414972283288027144/423517930819551242/unknown.png">
+
+1. Remove all apostrophes like ' typically in bot name but if in password please change your PT password to not include these. 
