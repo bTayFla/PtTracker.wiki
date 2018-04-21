@@ -9,16 +9,19 @@
 ```
 {
   "General": {
-    "UserId": "123456",
-    "LicenseKey": "XXXX-XXXX-XXXX-XXXX",
     "BotName": "",
     "Port": 3000,
     "FiatCurrency": "USD",
-    "SslEnabled": "false"
+    "SslEnabled": "false",
+    "LogLevel": "info",
+    "PtDataSyncSecs": 15,
+    "ConfigSyncSecs": 5
   },
   "ProfitTrailer": {
     "WebUrl": "http://localhost:8081",
-    "WebPassword": "letmein"
+    "WebPassword": "letmein",
+    "License": "abc123",
+    "Exchange": "BINANCE"
   },
   "Transfers": {
     "01/01/2018": 0.01,
