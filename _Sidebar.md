@@ -26,5 +26,6 @@
 <br>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
 </br>
+<br>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
 </ul>
