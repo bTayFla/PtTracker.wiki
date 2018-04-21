@@ -63,4 +63,4 @@
 
 <h2>Pulling data from first bot on multi-bot setup</h2>
 
-1. Delete your second PtTracker folder and do a fresh install using the "Multi-Bot Guide"
+1. Delete your second PtTracker folder and do a fresh install using the "Multi Bot Guide"
