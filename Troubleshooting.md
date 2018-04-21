@@ -60,3 +60,7 @@
 1. If on Windows please make sure you unblocked the application using the setup guide for windows
 
 2. Make a virus protection exemption for the whole PtTracker folder as sometimes webservers do get flagged as viruses. 
+
+<h2>Pulling data from first bot on multi-bot setup</h2>
+
+1. Delete your second PtTracker folder and do a fresh install using the "Multi-Bot Setup Guide"
