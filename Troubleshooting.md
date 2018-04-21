@@ -64,3 +64,7 @@
 <h2>Pulling data from first bot on multi-bot setup</h2>
 
 1. Delete your second PtTracker folder and do a fresh install using the "Multi Bot Guide"
+
+<h2>Could not validate license with or without close/crash</h2>
+
+1. You must use your PT License with correct exchange (NOT PTTRACKER LICENSE)
