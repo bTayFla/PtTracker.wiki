@@ -24,6 +24,7 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi"><b>Raspberry Pi</b></a></li>
 </ul>
 <br>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
 </br>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
 </ul>
