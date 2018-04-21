@@ -9,24 +9,24 @@
 ```
 {
   "General": {
-    "BotName": "",
-    "Port": 3000,
-    "FiatCurrency": "USD",
-    "SslEnabled": "false",
-    "LogLevel": "info",
-    "PtDataSyncSecs": 15,
-    "ConfigSyncSecs": 5
+    "BotName": "", // The name you want displayed on PtTracker
+    "Port": 3000, // The port PtTracker GUI will be accessed from
+    "FiatCurrency": "USD", // Your base local fiat currency NOT CRYPTOCURRENCY 
+    "SslEnabled": "false", // If you want ssl please read the note in the step above this
+    "LogLevel": "info", // Other option is debug for debugging with tons of info spam
+    "PtDataSyncSecs": 15, // How often it checks PT for data updates
+    "ConfigSyncSecs": 5 // How often this file is checked
   },
   "ProfitTrailer": {
-    "WebUrl": "http://localhost:8081",
-    "WebPassword": "letmein",
-    "License": "abc123",
-    "Exchange": "BINANCE"
+    "WebUrl": "http://localhost:8081", // ONLY change port as you are running this on the same machine as PT
+    "WebPassword": "letmein", // Your PT password used to allow us to access data
+    "License": "abc123", // Your PT License used to allow us to access data
+    "Exchange": "BINANCE" // Your PT exchange for this bot to format properly
   },
   "Transfers": {
-    "01/01/2018": 0.01,
-    "06/15/2018": -0.01,
-    "12/30/2018": 0.01
+    "01/01/2018": 0.01, // You can NOT remove this section if you do not have transfers
+    "06/15/2018": -0.01, // Just set the default transfer to 0 for the ammount
+    "12/30/2018": 0.01 // Format is Month Day Year
   }
 }
 ```
