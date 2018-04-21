@@ -50,3 +50,5 @@
 14. You must log in using your ProfitTrailer Password.
 
 15. If you do plan to access this from other devices other than the host machine please <b><a href="https://pttracker.net/license/changeIP/" onclick="window.open(this.href); return false;" onkeypress="window.open(this.href); return false;">register the host IP.</a></b>
+
+16. <b>If running multiple bots/exchanges.</b> https://github.com/bTayFla/PtTracker/wiki/Multi-Bot-Guide
