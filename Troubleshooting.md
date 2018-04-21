@@ -65,6 +65,10 @@
 
 1. Delete your second PtTracker folder and do a fresh install using the "Multi Bot Guide"
 
-<h2>Could not validate license with or without close/crash</h2>
+<h2>Could not validate license</h2>
+
+1. You must use your PT License with correct exchange (NOT PTTRACKER LICENSE)
+
+<h2>Crash/close on run</h2>
 
 1. You must use your PT License with correct exchange (NOT PTTRACKER LICENSE)
