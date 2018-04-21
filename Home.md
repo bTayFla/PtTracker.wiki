@@ -4,7 +4,7 @@
 
 <a href="https://discord.gg/K9a37Vh"><img src="https://vignette.wikia.nocookie.net/rblxofftopic/images/b/bd/Discord_logo_svg.png/revision/latest/scale-to-width-down/640?cb=20170707023932" height="50">
 
-<b>These instructions and all information seen here are for v2.0 and future releases only!</b>
+<b>These instructions and all information seen here are for v2.1 and future releases only!</b>
 
 <img src="https://pttracker.net/img/2.0/dt1.jpg">
 
