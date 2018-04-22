@@ -33,7 +33,7 @@
 
 3. The most commor error is having improper spacing on lines or having an extra comma / missing a comma after each line in a string except the last.
 
-<h2>Console says can not log into ProfitTrailer</h2>
+<h2>Console says can not log into ProfitTrailer OR Could not fetch data from ProfitTrailer</h2>
 
 1. Stop the PtTracker application.
 
@@ -44,6 +44,8 @@
 4. Make sure PT is running.
 
 5. Start the PtTracker application.
+
+6. If this continues reset your pt password! https://wiki.profittrailer.com/doku.php?id=faq#how_can_i_set_or_reset_a_password
 
 <h2>Nothing shows up in the monitoring screen when I run</h2>
 
