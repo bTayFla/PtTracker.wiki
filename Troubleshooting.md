@@ -25,7 +25,7 @@
   },
   "Transfers": {
     "01/01/2018": 0.01, // You can NOT remove this section if you do not have transfers
-    "06/15/2018": -0.01, // Just set the default transfer to 0 for the ammount
+    "06/15/2018": -0.01, // Just set the default transfer to 0 for the amount
     "12/30/2018": 0.01 // Format is Month Day Year
   }
 }
