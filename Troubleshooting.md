@@ -33,7 +33,7 @@
 
 3. The most commor error is having improper spacing on lines or having an extra comma / missing a comma after each line in a string except the last.
 
-<h2>Console says can not log into ProfitTrailer OR Could not fetch data from ProfitTrailer</h2>
+<h2>Console says can not log into ProfitTrailer OR Could not fetch data from ProfitTrailer OR says password incorrect!</h2>
 
 1. Stop the PtTracker application.
 
