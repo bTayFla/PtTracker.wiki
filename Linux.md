@@ -57,7 +57,7 @@
   "apps": [
     {
       "name": "PTTracker",
-      "cwd": "./",
+      "cwd": ".",
       "script": "PtTracker",
       "node_args": [],
       "log_date_format": "YYYY-MM-DD HH:mm Z",
