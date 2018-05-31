@@ -15,7 +15,8 @@
     "SslEnabled": "false", // If you want ssl please read the note in the step above this
     "LogLevel": "info", // Other option is debug for debugging with tons of info spam
     "PtDataSyncSecs": 15, // How often it checks PT for data updates
-    "ConfigSyncSecs": 5 // How often this file is checked
+    "ConfigSyncSecs": 5, // How often this file is checked
+    "TimeFormat": 24 // Insert your time format, either 12hours or 24hours clocks
   },
   "ProfitTrailer": {
     "WebUrl": "http://localhost:8081", // ONLY change port as you are running this on the same machine as PT
