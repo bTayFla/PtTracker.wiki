@@ -11,7 +11,7 @@
 </br>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></font></li>
-<li><a href="https://pttracker.net/update/"><b>Updates</b></a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/releases"><b>Updates</b></a></li>
 <li><a href="https://pttracker.net/#services"><b>Features</b></a></li>
 <li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
 <br>
