@@ -5,6 +5,7 @@
 1. Please validate your json file here https://jsonlint.com/ which will tell you if it has an error and what line it is on. 
 
 2. The default config with 3 transfers should look like this 
+
 **This is an example config. Please delete all comments, if you decide to copy/paste it anyway.**
 
 ```
