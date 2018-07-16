@@ -1,5 +1,15 @@
-Read this then follow the exact same setup guide as per your OS!
+# How to set up multiple trackers for my multiple bots.
 
-1. Make sure to add 1 to the port so that the first bot is on 3000 and second is 3001 and so on... If you mess this up the tracker will not launch!
-2. Make sure to change the WebUrl as per each pt bot you want this to pull from! If you mess this up you will pull data from the wrong bot! 
-3. Also make sure to change the WebPassword, License, and Exchange or else there will be more issues!
+## PtTracker #1 - ProfitTrailer #1
+1. Download a fresh copy of PtTracker here: [https://github.com/bTayFla/PtTracker/releases/](Latest Release)
+2. Setup PtTracker as per the OS instructions.
+4. Be mindful of which port you specify for PtTracker.
+5. Go to your PtTracker URL to confirm its all working.
+
+## PtTracker #2 - ProfitTrailer #2
+6. Download a new copy of PtTracker here: [https://github.com/bTayFla/PtTracker/releases/](Latest Release)
+<br>**It's important that you get a clean installation of PtTracker, to start completely fresh**
+7. Setup PtTracker as per the OS instructions - Make sure to choose a different port for PtTracker than step 2.
+8. Go to your PtTracker URL to confirm its all working.
+
+If you are having issues setting your PtTrackers up, please visit our [Troubleshooting Guide](https://github.com/bTayFla/PtTracker/wiki/Troubleshooting).
