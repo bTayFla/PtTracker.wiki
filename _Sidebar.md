@@ -23,6 +23,7 @@
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Mac"><b>Mac</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi"><b>Raspberry Pi</b></a></li>
 </ul>
+<br>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Multi-Bot-Guide"><b>Multi Bot Guide</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Access-On-The-Go"><b>Access On The Go</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
