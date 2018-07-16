@@ -2,43 +2,44 @@
 
 <img src="https://media.discordapp.net/attachments/415769827941154827/423195885569179648/unknown.png">
 
-1. Please valadate your json file here https://jsonlint.com/ which will tell you if it has an error and what line it is on. 
+1. Please validate your json file here https://jsonlint.com/ which will tell you if it has an error and what line it is on. 
 
 2. The default config with 3 transfers should look like this 
+**This is an example config. Please delete all comments, if you decide to copy/paste it anyway.**
 
 ```
 {
   "General": {
     "BotName": "", // The name you want displayed on PtTracker
     "Port": 3000, // The port PtTracker GUI will be accessed from
-    "FiatCurrency": "USD", // Your base local fiat currency NOT CRYPTOCURRENCY 
+    "FiatCurrency": "USD", // Your base local fiat currency - **NOT CRYPTOCURRENCY** 
     "SslEnabled": "false", // If you want ssl please read the note in the step above this
-    "LogLevel": "info", // Other option is debug for debugging with tons of info spam
+    "LogLevel": "info", // can be info or debug (turn on debug if you are troubleshooting issues)
     "PtDataSyncSecs": 15, // How often it checks PT for data updates
     "ConfigSyncSecs": 5, // How often this file is checked
     "TimeFormat": 24 // Insert your time format, either 12hours or 24hours clocks
   },
   "ProfitTrailer": {
-    "WebUrl": "http://localhost:8081", // ONLY change port as you are running this on the same machine as PT
+    "WebUrl": "http://localhost:8081", // The url and port of which your PT is running from
     "WebPassword": "letmein", // Your PT password used to allow us to access data
-    "License": "abc123", // Your PT License used to allow us to access data
-    "Exchange": "BINANCE" // Your PT exchange for this bot to format properly
+    "License": "abc123", // Your PT Pro License (or lifetime license)
+    "Exchange": "BINANCE" // The exchange your PT License is attached to
   },
   "Transfers": {
-    "01/01/2018": 0.01, // You can NOT remove this section if you do not have transfers
-    "06/15/2018": -0.01, // Just set the default transfer to 0 for the amount
-    "12/30/2018": 0.01 // Format is Month Day Year
+    "01/01/2018": 0.01, // First line of transfer can be seen as your start balance.
+    "06/15/2018": -0.01, // If you withdraw any funds from your pt instance add the date and transfer amount with a minus
+    "12/30/2018": 0.01 // If you deposit more funds into your pt instance add the amount and date
   }
 }
 ```
 
-3. The most commor error is having improper spacing on lines or having an extra comma / missing a comma after each line in a string except the last.
+3. The most common error is having improper spacing on lines or having an extra comma / missing a comma after each line in a string except the last.
 
 <h2>Console says can not log into ProfitTrailer OR Could not fetch data from ProfitTrailer OR says password incorrect/invalid!</h2>
 
 1. Stop the PtTracker application.
 
-2. Make sure your WebUrl is correct WITH the correct port ending.
+2. Make sure your WebUrl is correct WITH the correct port.
 
 3. Make sure your WebPassword is correct.
 
