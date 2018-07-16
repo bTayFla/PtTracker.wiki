@@ -31,4 +31,5 @@
 </br>
 <br>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
+<li><a href="https://github.com/bTayFla/PtTracker/wiki/Example-Config"><b>Example Config</b></a></li>
 </ul>
