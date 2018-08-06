@@ -16,7 +16,7 @@ If you are having issues, please see our [Troubleshooting guide](https://github.
   },
   "ProfitTrailer": {
     "WebUrl": "http://localhost:8081",
-    "WebPassword": "letmein",
+    "ServerApiToken": "letmein",
     "License": "abc123",
     "Exchange": "BINANCE"
   },
