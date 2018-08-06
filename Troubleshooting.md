@@ -22,7 +22,7 @@
   },
   "ProfitTrailer": {
     "WebUrl": "http://localhost:8081", // The url and port of which your PT is running from
-    "WebPassword": "letmein", // Your PT password used to allow us to access data
+    "ServerApiToken": "letmein", // Your PT ApiToken (server.api_token in your PT application.properties file)
     "License": "abc123", // Your PT Pro License (or lifetime license)
     "Exchange": "BINANCE" // The exchange your PT License is attached to
   },
