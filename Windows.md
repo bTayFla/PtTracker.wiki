@@ -13,22 +13,23 @@
   "General": {
     "BotName": "", // The name you want displayed on PtTracker
     "Port": 3000, // The port PtTracker GUI will be accessed from
-    "FiatCurrency": "USD", // Your base local fiat currency NOT CRYPTOCURRENCY 
+    "FiatCurrency": "USD", // Your base local fiat currency - **NOT CRYPTOCURRENCY** 
     "SslEnabled": "false", // If you want ssl please read the note in the step above this
-    "LogLevel": "info", // Other option is debug for debugging with tons of info spam
+    "LogLevel": "info", // can be info or debug (turn on debug if you are troubleshooting issues)
     "PtDataSyncSecs": 15, // How often it checks PT for data updates
-    "ConfigSyncSecs": 5 // How often this file is checked
+    "ConfigSyncSecs": 5, // How often this file is checked
+    "TimeFormat": 24 // Insert your time format, either 12hours or 24hours clocks
   },
   "ProfitTrailer": {
-    "WebUrl": "http://localhost:8081", // ONLY change port as you are running this on the same machine as PT
-    "WebPassword": "letmein", // Your PT password used to allow us to access data
-    "License": "abc123", // Your PT License used to allow us to access data
-    "Exchange": "BINANCE" // Your PT exchange for this bot to format properly
+    "WebUrl": "http://localhost:8081", // The url and port of which your PT is running from
+    "ServerApiToken": "letmein", // Your PT ApiToken (server.api_token in your PT application.properties file)
+    "License": "abc123", // Your PT Pro License (or lifetime license)
+    "Exchange": "BINANCE" // The exchange your PT License is attached to
   },
   "Transfers": {
-    "01/01/2018": 0.01, // You can NOT remove this section if you do not have transfers
-    "06/15/2018": -0.01, // Just set the default transfer to 0 for the ammount
-    "12/30/2018": 0.01 // Format is Month Day Year
+    "01/01/2018": 0.01, // First line of transfer can be seen as your start balance.
+    "06/15/2018": -0.01, // If you withdraw any funds from your pt instance add the date and transfer amount with a minus
+    "12/30/2018": 0.01 // If you deposit more funds into your pt instance add the amount and date
   }
 }
 ```
