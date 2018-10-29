@@ -13,6 +13,7 @@
   "General": {
     "BotName": "", // The name you want displayed on PtTracker
     "Port": 3000, // The port PtTracker GUI will be accessed from
+    "Password": "My-PtTracker-Password", // The Password you want to use with the Tracker GUI
     "FiatCurrency": "USD", // Your base local fiat currency - **NOT CRYPTOCURRENCY** 
     "SslEnabled": "false", // If you want ssl please read the note in the step above this
     "LogLevel": "info", // can be info or debug (turn on debug if you are troubleshooting issues)
