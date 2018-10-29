@@ -7,6 +7,7 @@ If you are having issues, please see our [Troubleshooting guide](https://github.
   "General": {
     "BotName": "My Bot",
     "Port": 8082,
+    "Password": "My-PtTracker-Password",
     "FiatCurrency": "USD",
     "SslEnabled": "false",
     "LogLevel": "info",
